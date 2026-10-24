@@ -1,21 +1,22 @@
-# Technical Roadmap & Milestones
+# Roadmap and versions
 
-The development of **Android App Update Checker & Release Monitor** is organized into four strategic milestones:
+Update Radar follows [Semantic Versioning](https://semver.org/). Each version has a GitHub milestone, a `vX.Y.Z` tag and a release with the signed APK and its SHA-256.
 
-## Milestone Breakdown
+| Version | Status | Highlights |
+|---|---|---|
+| [v0.1.0](https://github.com/Bosaj/android-update-checker/releases/tag/v0.1.0) | ✅ released | Repository foundation |
+| [v1.0.0](https://github.com/Bosaj/android-update-checker/releases/tag/v1.0.0) | ✅ released | App inventory, staleness, Wi-Fi reminders, store deep links, review flow, recently-updated feed, English/French/Arabic |
+| [v1.0.1](https://github.com/Bosaj/android-update-checker/releases/tag/v1.0.1) | ✅ released | Update all in Play Store, landscape scrolling |
+| v1.1.0 | ✅ ready | Google Play ready (API 36), Check them all, last used, 8 languages with an in-app picker, privacy policy, licences, security hardening |
+| v1.2.0 | 🗓 next | Home-screen widget; optional, opt-in source checks (F-Droid index, GitHub releases with ETag caching and SHA-256 checks) |
 
-### Milestone v0.1 — Foundation & Core Scaffolding
-* **Objective:** Core version comparator adhering to Semantic Versioning and Google Play versionCode.
-* **Deliverables:** Core architecture, basic pipeline, standard documentation, and CI integration.
+## Rules
+- A fix is a PATCH, a backward-compatible feature is a MINOR, a breaking change is a MAJOR.
+- Every issue belongs to the milestone of the version that ships it.
+- `versionCode` goes up by one with every release.
 
-### Milestone v0.2 — Feature Expansion & Deep Pipelines
-* **Objective:** GitHub Releases and custom JSON remote endpoints fetchers with caching.
-* **Deliverables:** Multimodal ingestion, expanded domain models, and automated test suites.
+## Ideas being weighed
+- An in-app update prompt for Update Radar's own updates when installed from Google Play (Play In-App Updates API).
+- Grouping the review by store, so Galaxy Store and Play Store apps come in two runs.
 
-### Milestone v0.3 — Intelligence, Refinement & Safety
-* **Objective:** Material 3 in-app update prompt dialog (flexible vs immediate update).
-* **Deliverables:** Advanced evaluation logic, heuristic calibration, and performance profiling.
-
-### Milestone v0.4 — Production Readiness & Ecosystem Integration
-* **Objective:** Background WorkManager periodic update inspector with notification dispatcher.
-* **Deliverables:** Client UI / CLI tooling, cloud deployment manifests, and partner integrations.
+Open items live in the [issues](https://github.com/Bosaj/android-update-checker/issues) and [milestones](https://github.com/Bosaj/android-update-checker/milestones).

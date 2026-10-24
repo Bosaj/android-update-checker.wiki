@@ -1,2 +1,2 @@
 ---
-*Android App Update Checker & Release Monitor Documentation — Maintained by [@Bosaj](https://github.com/Bosaj)*
+*Update Radar · رادار التحديثات — MIT License · maintained by [@Bosaj](https://github.com/Bosaj) (Oussama EL HADJI)*
