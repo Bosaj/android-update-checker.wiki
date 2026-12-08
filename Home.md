@@ -1,5 +1,7 @@
 # Update Radar · رادار التحديثات — Wiki
 
+**Download page:** <https://bosaj.github.io/android-update-checker/> (direct download of the latest release, with install steps)
+
 **Update Radar** is an offline Android app that shows which apps have gone stale and takes you to the store that can update them — Play Store and Galaxy Store. It has **no internet permission**.
 
 Current version: **v1.2.0** · [Download](https://github.com/Bosaj/android-update-checker/releases/latest) · [README](https://github.com/Bosaj/android-update-checker#readme) · [Changelog](https://github.com/Bosaj/android-update-checker/blob/main/CHANGELOG.md)
